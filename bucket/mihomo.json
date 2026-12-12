@@ -1,12 +1,12 @@
 {
-    "version": "1.19.34",
+    "version": "1.19.35",
     "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
     "homepage": "https://github.com/MetaCubeX/mihomo",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v1.19.34.zip",
-            "hash": "f6b855de8722781caea62686f0301f89625fc558d48c1103ffdd98dad7f7f488"
+            "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-windows-amd64-v1.19.35.zip",
+            "hash": "802bfedf75c9ae55dbf8140941467dffb38750e802a2332dc3f6ad66fc436a18"
         }
     },
     "pre_install": "Get-ChildItem \"$dir\\mihomo*.exe\" | Rename-Item -NewName 'mihomo.exe'",
